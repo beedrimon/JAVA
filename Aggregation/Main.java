@@ -7,8 +7,8 @@ public class Main {
         Player player3 = new Player("Keith", "Tank");
         Player player4 = new Player("Kengks", "Marksman");
 
-        Team team1 = new Team(null);
-        Team team2 = new Team(null);
+        Team team1 = new Team("Kiki");
+        Team team2 = new Team("Lili");
         
         team1.addPlayer(player1);
         team1.addPlayer(player2);

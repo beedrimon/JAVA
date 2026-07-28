@@ -23,6 +23,7 @@ public class Team{
     }
 
     public void showRoster(){
+        System.out.println(teamName);
         for(int i = 0 ; i < playerCount ; i++){
             System.out.println(rosters[i].getName() + " - " + rosters[i].getRole());
         }
