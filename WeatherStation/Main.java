@@ -22,7 +22,8 @@ public class Main {
 
             System.out.print("Enter your locations humidity level: ");
             double currentHumidity = sc.nextDouble();
-
+            sc.nextLine();
+            
             SecondSensor humidity = new SecondSensor(currentHumidity);
 
             station.addSensor(temp);
